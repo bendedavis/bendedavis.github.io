@@ -2,6 +2,16 @@
 
 Newest first. Every change to the site gets an entry here.
 
+## 1.7.6 - 2026-11-28
+- Voltage Modular catalog (/voltage.html): BIAMP tile added
+  under a new SERIES CIRCUIT section - BIAMP (split-band
+  distortion, Cherry Audio product 9862) was submitted to the
+  store today (submission 8915); its tile joins the catalog in
+  the same pass, linking to its Cherry Audio store page.
+  Render: renders/BIAMP.png with renders/thumbs/BIAMP.jpg,
+  from the module's own store skiff render. No other tile or
+  page changed.
+
 ## 1.7.5 - 2026-11-10
 - /links: the First Contact "in development" teaser row is
   REMOVED, per Ben's ruling (2026-11-10). It was the only
