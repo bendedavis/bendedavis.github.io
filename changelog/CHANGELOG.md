@@ -2,6 +2,14 @@
 
 Newest first. Every change to the site gets an entry here.
 
+## 1.7.7 - 2026-11-28
+- Voltage Modular catalog (/voltage.html): BIAMP tile moved
+  from the SERIES CIRCUIT section into SERIES ONE, per Ben's
+  ruling the same day - BIAMP re-homes to Series One (Series
+  Circuit has the PCB look; BIAMP's face reads Series One).
+  The SERIES CIRCUIT section held only BIAMP, so its header
+  is removed. No other tile or page changed.
+
 ## 1.7.6 - 2026-11-28
 - Voltage Modular catalog (/voltage.html): BIAMP tile added
   under a new SERIES CIRCUIT section - BIAMP (split-band
