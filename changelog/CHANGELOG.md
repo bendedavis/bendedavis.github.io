@@ -2,6 +2,11 @@
 
 Newest first. Every change to the site gets an entry here.
 
+## 1.7.8 - 2026-11-28
+- Manuals: VGATE manual (Rev 2, 2026-11-28) hosted at
+  /manuals/VGATE-Manual.pdf - the Cherry Audio product
+  page's Help Url points here. No page or tile changed.
+
 ## 1.7.7 - 2026-11-28
 - Voltage Modular catalog (/voltage.html): BIAMP tile moved
   from the SERIES CIRCUIT section into SERIES ONE, per Ben's
