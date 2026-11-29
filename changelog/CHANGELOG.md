@@ -2,6 +2,12 @@
 
 Newest first. Every change to the site gets an entry here.
 
+## 1.7.9 - 2026-11-28
+- Manuals: VGATE manual updated to Rev 3 - all ten
+  per-channel settings now listed in one section, and
+  the RLEN wording is plain (no math jargon). Same URL:
+  /manuals/VGATE-Manual.pdf. No page or tile changed.
+
 ## 1.7.8 - 2026-11-28
 - Manuals: VGATE manual (Rev 2, 2026-11-28) hosted at
   /manuals/VGATE-Manual.pdf - the Cherry Audio product
