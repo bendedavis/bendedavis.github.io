@@ -2,6 +2,20 @@
 
 Newest first. Every change to the site gets an entry here.
 
+## 1.7.9 - 2026-12-03
+- Voltage Modular catalog (/voltage.html): tiles added for
+  four modules Cherry Audio approved and that were put live
+  in the store today - ORRERY in SERIES ONE, RIME in
+  SERIES TEMPER, INVRT and GANG in SERIES UTIL. Renders:
+  renders/<CODE>.png with renders/thumbs/<CODE>.jpg, from
+  each module's own store skiff render. SPRD also went live
+  today but has no tile yet: SPRD is Series Micro, which has
+  no section on the page - its placement awaits Ben's word
+  (same treatment as VIEW, SKEY and SUMO in 1.7.8). PHSE
+  Build 6 also went live today, updating the already-live
+  PHSE; its tile already existed. No other tile or page
+  changed.
+
 ## 1.7.8 - 2026-12-03
 - Voltage Modular catalog (/voltage.html): tiles added for
   eight modules Cherry Audio approved and that were put live
