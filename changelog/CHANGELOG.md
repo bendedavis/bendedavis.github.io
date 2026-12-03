@@ -2,6 +2,21 @@
 
 Newest first. Every change to the site gets an entry here.
 
+## 1.7.16 - 2026-12-03
+- Voltage Modular catalog (/voltage.html): tile added
+  for VIEW, live in the store (dashboard Build 6,
+  product 9794, published 2026-12-03). Ben ruled
+  (2026-12-03) that VIEW is Series One - its panel
+  prints SERIES ONE and it stays Series One - so the
+  tile stands in SERIES ONE at its alphabetical
+  position (after VIBE, before WALL), per the standing
+  alphabetical-within-section rule. The JSON-LD
+  ItemList entry was added at the matching position
+  (49) and positions were renumbered to match the
+  displayed order. Tile render is VIEW's own
+  seated-screw skiff render. No other tile or page
+  changed.
+
 ## 1.7.15 - 2026-12-03
 - Voltage Modular catalog (/voltage.html): BOIL tile
   moved back from SERIES MINIM to SERIES ONE, on
