@@ -2,6 +2,15 @@
 
 Newest first. Every change to the site gets an entry here.
 
+## 1.7.11 - 2026-12-03
+- Voltage Modular catalog (/voltage.html): new SERIES
+  MICRO section added on Ben's ruling, with tiles for
+  the six live Series Micro modules - SPRD, GRAB, TONE,
+  RAMP, PROD and QUAD. Renders: renders/<CODE>.png with
+  renders/thumbs/<CODE>.jpg, from each module's own store
+  skiff render (SPRD from the canvas-fix v3 skiff now on
+  its dashboard build). No other tile or page changed.
+
 ## 1.7.10 - 2026-12-03
 - Voltage Modular catalog (/voltage.html): tiles added for
   two modules Cherry Audio approved and that were put live
