@@ -2,6 +2,20 @@
 
 Newest first. Every change to the site gets an entry here.
 
+## 1.7.15 - 2026-12-03
+- Voltage Modular catalog (/voltage.html): BOIL tile
+  moved back from SERIES MINIM to SERIES ONE, on
+  Ben's correction (2026-12-03) - BOIL is a Series One
+  module; the 1.7.12 move to MINIM rested on the copy
+  of record's series line, which Ben overrules. The
+  tile stands in SERIES ONE at its alphabetical
+  position (after BIAMP, before BONG), per the
+  standing alphabetical-within-section rule; the
+  JSON-LD ItemList entry moved with it (position 5)
+  and positions were renumbered to match the displayed
+  order. Tile markup, link and render unchanged. No
+  other tile or page changed.
+
 ## 1.7.14 - 2026-12-03
 - Voltage Modular catalog (/voltage.html): STANDING
   SITE RULE, on Ben's ruling (voice, 2026-12-03) -
