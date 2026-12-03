@@ -2,6 +2,23 @@
 
 Newest first. Every change to the site gets an entry here.
 
+## 1.7.13 - 2026-12-03
+- Voltage Modular catalog (/voltage.html): new SERIES
+  CIRCUIT section added on Ben's ruling, with tiles for
+  the two live Series Circuit modules - SKEY and SUMO.
+  Both are live in the store (SKEY dashboard Build 10,
+  SUMO dashboard Build 10) and their series of record is
+  Series Circuit; the page had no Circuit section, so
+  they had no tiles until now. SUMO's tile links its
+  store page under its server slug (modules/sumr, the
+  name it shipped under before the SUMO rename). Renders:
+  renders/<CODE>.png with renders/thumbs/<CODE>.jpg,
+  from each module's own store skiff render (the v4
+  seated-screw set now on their dashboard builds). PUNK
+  is also Series Circuit per the same ruling but is not
+  live yet, so it has no tile. No other tile or page
+  changed.
+
 ## 1.7.12 - 2026-12-03
 - Voltage Modular catalog (/voltage.html): BOIL tile
   moved from SERIES ONE to SERIES MINIM - BOIL went
