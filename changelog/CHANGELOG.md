@@ -2,6 +2,23 @@
 
 Newest first. Every change to the site gets an entry here.
 
+## 1.7.14 - 2026-12-03
+- Voltage Modular catalog (/voltage.html): STANDING
+  SITE RULE, on Ben's ruling (voice, 2026-12-03) -
+  within every series section, the module tiles are
+  sorted alphabetically by the module's displayed
+  name. All six sections re-sorted in this pass
+  (SERIES ONE, SERIES TEMPER, SERIES MINIM, SERIES
+  MICRO, SERIES CIRCUIT, SERIES UTIL); the JSON-LD
+  ItemList positions were updated to match the new
+  displayed order. Section order is unchanged, and
+  the site's top-level order (Voltage Modular, Tern,
+  First Contact) is untouched - the rule applies
+  underneath the Voltage Modular page only. No tile
+  markup, link or render changed - order only. Every
+  future tile added to the page goes in at its
+  alphabetical position in its section.
+
 ## 1.7.13 - 2026-12-03
 - Voltage Modular catalog (/voltage.html): new SERIES
   CIRCUIT section added on Ben's ruling, with tiles for
