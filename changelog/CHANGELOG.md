@@ -2,6 +2,18 @@
 
 Newest first. Every change to the site gets an entry here.
 
+## 1.7.12 - 2026-12-03
+- Voltage Modular catalog (/voltage.html): BOIL tile
+  moved from SERIES ONE to SERIES MINIM - BOIL went
+  live in the store today (dashboard Build 4) and is
+  a Series MINIM module per its copy of record (it is
+  also a MINIM Complete bundle member); its tile had
+  been placed in Series One. BIAMP (dashboard Build 2)
+  and BALV (dashboard Build 7) also went live today -
+  their tiles already stand in SERIES ONE and SERIES
+  UTIL and are unchanged. No other tile or page
+  changed.
+
 ## 1.7.11 - 2026-12-03
 - Voltage Modular catalog (/voltage.html): new SERIES
   MICRO section added on Ben's ruling, with tiles for
