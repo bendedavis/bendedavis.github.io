@@ -2,16 +2,19 @@
 
 Newest first. Every change to the site gets an entry here.
 
-## 1.7.9 - 2026-11-28
-- Manuals: VGATE manual updated to Rev 3 - all ten
-  per-channel settings now listed in one section, and
-  the RLEN wording is plain (no math jargon). Same URL:
-  /manuals/VGATE-Manual.pdf. No page or tile changed.
-
-## 1.7.8 - 2026-11-28
-- Manuals: VGATE manual (Rev 2, 2026-11-28) hosted at
-  /manuals/VGATE-Manual.pdf - the Cherry Audio product
-  page's Help Url points here. No page or tile changed.
+## 1.7.8 - 2026-12-03
+- Voltage Modular catalog (/voltage.html): tiles added for
+  eight modules Cherry Audio approved and that were put live
+  in the store today - AURA, FAR, GRNLR, TIMP and WISP in
+  SERIES ONE (AURA and GRNLR are Series One FX; FX tiles sit
+  in the Series One grid), SINA in SERIES MINIM, CVWRP and
+  TRIM in SERIES UTIL. Renders: renders/<CODE>.png with
+  renders/thumbs/<CODE>.jpg, from each module's own store
+  skiff render. VIEW, SKEY and SUMO also went live today but
+  have no tile yet: VIEW has no series of record, and SKEY /
+  SUMO are Series Circuit, which has had no section on the
+  page since the 2026-11-28 BIAMP ruling - their placement
+  awaits Ben's word. No other tile or page changed.
 
 ## 1.7.7 - 2026-11-28
 - Voltage Modular catalog (/voltage.html): BIAMP tile moved
