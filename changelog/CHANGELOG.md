@@ -2,6 +2,18 @@
 
 Newest first. Every change to the site gets an entry here.
 
+## 1.7.10 - 2026-12-03
+- Voltage Modular catalog (/voltage.html): tiles added for
+  two modules Cherry Audio approved and that were put live
+  in the store today - MDLO and GATRV in SERIES ONE.
+  Renders: renders/<CODE>.png with renders/thumbs/<CODE>.jpg,
+  from each module's own store skiff render. GRAB, TONE,
+  RAMP, PROD and QUAD also went live today but have no tile
+  yet: all five are Series Micro, which has no section on
+  the page - their placement awaits Ben's word (same
+  treatment as SPRD in 1.7.9). No other tile or page
+  changed.
+
 ## 1.7.9 - 2026-12-03
 - Voltage Modular catalog (/voltage.html): tiles added for
   four modules Cherry Audio approved and that were put live
