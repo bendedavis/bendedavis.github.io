@@ -2,6 +2,16 @@
 
 Newest first. Every change to the site gets an entry here.
 
+## 1.7.17 - 2026-12-04
+- Voltage Modular catalog (/voltage.html): BEST SELLERS
+  section added above SERIES ONE, surfacing the eight
+  modules with verified paid sales across Nov 6-Dec 4
+  (RIME, ANVIL, PHSE, BIAMP, GANG, SPRD, ORRERY, WISP -
+  sales records in ~/workspace/vm/SALES-TREND-2026-12-04.md).
+  Tiles are verbatim copies of the existing series tiles;
+  no links or prices changed. Marketing merchandising under
+  Ben's delegated site authority (2026-11-09).
+
 ## 1.7.16 - 2026-12-03
 - Voltage Modular catalog (/voltage.html): tile added
   for VIEW, live in the store (dashboard Build 6,
