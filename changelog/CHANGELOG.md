@@ -2,6 +2,21 @@
 
 Newest first. Every change to the site gets an entry here.
 
+## 1.7.20 - 2026-12-07
+- Homepage (/index.html): the VCV RACK tile image's
+  background reworked - the near-white backdrop is
+  gone. The desktop skiff render (the audited
+  production-parts render itself, unchanged) now sits
+  on a dark studio backdrop in the VOLTAGE MODULAR
+  tile's family above it: page-matching #0b0d0f base
+  with a broad, soft pool of light behind the case so
+  the black skiff and panels stand out by silhouette.
+  Ben (2026-12-07): "the white background doesn't
+  work with the rest of the page. Maybe a background
+  like the VM skiff above it but with softer lighting
+  to make the black panel stand out." Tile link and
+  markup unchanged; no other tile or page changed.
+
 ## 1.7.19 - 2026-12-07
 - Homepage (/index.html): the VCV RACK tile image is
   now the final icon - the 3D desktop skiff render
