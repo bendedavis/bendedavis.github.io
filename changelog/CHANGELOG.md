@@ -2,6 +2,29 @@
 
 Newest first. Every change to the site gets an entry here.
 
+## 1.7.21 - 2026-12-08
+- NEW PAGE (/datum.html): DATUM - VCV RACK. The Datum
+  modules for VCV Rack now have their own section on
+  the site (Ben, 2026-12-08: "make Datum section on
+  my website"). Hero is the existing desktop skiff
+  render (renders/VCVRACK.png); the page carries two
+  individual module tiles only, per the standing
+  site rule (individual modules only, no bundle or
+  storefront links): QNT - FREE
+  (https://payhip.com/b/pXTPi) and VGATE - $20
+  (https://payhip.com/b/BLRd3), with the modules' own
+  Rack previews as the tile images
+  (renders/QNT-VCV.png, renders/VGATE-VCV.png).
+- Homepage (/index.html): the VCV RACK tile now links
+  to datum.html instead of straight to the Payhip
+  store, and is labelled DATUM - VCV RACK. Tile image
+  unchanged.
+- Links (/links.html): two rows added at the top of
+  the link list - DATUM FOR VCV RACK (to
+  https://bendavis.io/datum.html) and VGATE - VCV
+  RACK (to the VGATE Payhip product page). All
+  existing rows unchanged.
+
 ## 1.7.20 - 2026-12-07
 - Homepage (/index.html): the VCV RACK tile image's
   background reworked - the near-white backdrop is
