@@ -2,6 +2,23 @@
 
 Newest first. Every change to the site gets an entry here.
 
+## 1.7.18 - 2026-12-07
+- Homepage (/index.html): VCV RACK entry added to the
+  home grid, linking straight to the Payhip store
+  (https://payhip.com/BendavisIO) - no intermediate
+  page. QNT and VGATE are the first BenDavis.IO modules
+  for VCV Rack, sold per module on Payhip (Ben, voice
+  2026-12-07). The tile image is an interim composite
+  of Rack's own module screenshots of the two shipped
+  2.2.5 faces (Rack -t previews); Ben's chosen final
+  icon - a 3D tabletop skiff render holding just the
+  two modules - replaces it when that render lands.
+  When the per-module Payhip product pages exist, the
+  store-root link is the swap point (record:
+  goals/bendavis-io-website/hidden_files/
+  vcv-homepage-entry-2026-12-07.md). No other tile or
+  page changed.
+
 ## 1.7.17 - 2026-12-04
 - Voltage Modular catalog (/voltage.html): BEST SELLERS
   section added above SERIES ONE, surfacing the eight
