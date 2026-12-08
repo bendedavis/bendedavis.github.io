@@ -2,6 +2,17 @@
 
 Newest first. Every change to the site gets an entry here.
 
+## 1.7.19 - 2026-12-07
+- Homepage (/index.html): the VCV RACK tile image is
+  now the final icon - the 3D desktop skiff render
+  (black pod case holding just QNT + VGATE, built from
+  the modules' production Blender parts), replacing the
+  interim Rack-screenshot composite from 1.7.18. The
+  tile still links straight to the Payhip store
+  (https://payhip.com/BendavisIO); no other tile or
+  page changed. Ben (2026-12-07): "Put it on the site
+  and I'll see if it fits the look."
+
 ## 1.7.18 - 2026-12-07
 - Homepage (/index.html): VCV RACK entry added to the
   home grid, linking straight to the Payhip store
