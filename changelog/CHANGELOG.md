@@ -2,6 +2,28 @@
 
 Newest first. Every change to the site gets an entry here.
 
+## 1.7.23 - 2026-12-11
+- VCV Rack page fix (Ben, 2026-12-11: page doesn't
+  show VBLK, and QNT's scale is huge; also don't
+  mention Datum as a selling point - they're just
+  VCV modules).
+  - VBLK added (/datum.html): tile VBLK - $20 to its
+    Payhip page (https://payhip.com/b/hcAg9), image
+    renders/VBLK-VCV.png (the module's real Rack face
+    proof, 1260x1140). Links (/links.html): VCV RACK
+    row subtitle names VBLK, new VBLK row added.
+  - QNT scale fixed: the page no longer uses the
+    equal-width .grid for modules. New .rack flex row
+    shows every module at the same height (340px,
+    260px on mobile) with width auto, matching the
+    previews' shared real height (1140px) - QNT is
+    narrow, VBLK mid, VGATE wide, as in a real rack.
+  - Datum wording removed from the VCV page: meta /
+    og / twitter descriptions, hero alt and the
+    feature line now read "Modules for VCV Rack"
+    naming QNT, VGATE and VBLK. Filename datum.html
+    unchanged.
+
 ## 1.7.22 - 2026-12-10
 - Label change (Ben, 2026-12-10: website says
   "datum-vcvrack" - take datum out): the VCV Rack
