@@ -50,7 +50,9 @@ ul.feat li:before { content:"\25B8"; color:#ff7a1a; position:absolute; left:2px;
 a.dl:hover { border-color:#ff7a1a; }
 .dl.soon { color:#454f57; border-color:#1e2429; }
 .dl.soon .sz { color:#454f57; }
-.rack { display:flex; flex-wrap:wrap; gap:26px; justify-content:center; }
+.rack { display:flex; flex-wrap:wrap; gap:26px; justify-content:center; align-items:flex-start; }
+.rack .tile { display:flex; flex-direction:column; align-items:center; }
+.rack .tile .imgwrap { background:transparent; }
 .rack .tile img { width:auto; height:340px; max-width:100%; }
 @media (max-width:560px) { .rack { gap:16px; } .rack .tile img { height:260px; } }
 @media (max-width:560px) { .grid { grid-template-columns:repeat(auto-fill,minmax(140px,1fr)); gap:16px; } header { padding-top:38px; } }

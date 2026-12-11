@@ -2,6 +2,19 @@
 
 Newest first. Every change to the site gets an entry here.
 
+## 1.7.24 - 2026-12-11
+- VCV Rack page: QNT white-gap fix (Ben, 2026-12-11
+  screenshot: pale bar to the right of the QNT
+  faceplate). The QNT image itself has no gap
+  (360x1140, content to the edge) - the bar was the
+  tile wrapper's pale background (#e8e6e1) showing
+  where the caption widened the tile past the narrow
+  QNT image. Scoped to the rack row on datum.html:
+  rack tiles are now centered flex columns so the
+  wrapper sizes to the image, and the rack wrapper
+  background is transparent. Voltage Modular grid
+  pages unchanged.
+
 ## 1.7.23 - 2026-12-11
 - VCV Rack page fix (Ben, 2026-12-11: page doesn't
   show VBLK, and QNT's scale is huge; also don't

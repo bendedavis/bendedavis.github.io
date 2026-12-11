@@ -1,5 +1,5 @@
 bendavis.io - site version
-Version: 1.7.23
+Version: 1.7.24
 Released: 2026-12-11
 
 The current version of the site lives in this file. The full
