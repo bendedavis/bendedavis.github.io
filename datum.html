@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BenDavis.IO &mdash; VCV Rack</title>
-<meta name="description" content="Datum modules for VCV Rack by BenDavis.IO: QNT, the scale source (free), and VGATE, the 8-channel pattern sequencer that shares that scale ($20), on Payhip.">
+<meta name="description" content="Modules for VCV Rack by BenDavis.IO: QNT, the scale source (free), VGATE, the 8-channel pattern sequencer that shares that scale ($20), and VBLK, the recordable fader bank ($20), on Payhip.">
 <link rel="canonical" href="https://bendavis.io/datum.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BenDavis.IO">
 <meta property="og:title" content="BenDavis.IO &mdash; VCV Rack">
-<meta property="og:description" content="Datum modules for VCV Rack by BenDavis.IO: QNT, the scale source (free), and VGATE, the 8-channel pattern sequencer that shares that scale ($20), on Payhip.">
+<meta property="og:description" content="Modules for VCV Rack by BenDavis.IO: QNT, the scale source (free), VGATE, the 8-channel pattern sequencer that shares that scale ($20), and VBLK, the recordable fader bank ($20), on Payhip.">
 <meta property="og:url" content="https://bendavis.io/datum.html">
 <meta property="og:image" content="https://bendavis.io/renders/VCVRACK.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="BenDavis.IO &mdash; VCV Rack">
-<meta name="twitter:description" content="Datum modules for VCV Rack by BenDavis.IO: QNT, the scale source (free), and VGATE, the 8-channel pattern sequencer that shares that scale ($20), on Payhip.">
+<meta name="twitter:description" content="Modules for VCV Rack by BenDavis.IO: QNT, the scale source (free), VGATE, the 8-channel pattern sequencer that shares that scale ($20), and VBLK, the recordable fader bank ($20), on Payhip.">
 <meta name="twitter:image" content="https://bendavis.io/renders/VCVRACK.png">
 <style>
 * { margin:0; padding:0; box-sizing:border-box; }
@@ -50,6 +50,9 @@ ul.feat li:before { content:"\25B8"; color:#ff7a1a; position:absolute; left:2px;
 a.dl:hover { border-color:#ff7a1a; }
 .dl.soon { color:#454f57; border-color:#1e2429; }
 .dl.soon .sz { color:#454f57; }
+.rack { display:flex; flex-wrap:wrap; gap:26px; justify-content:center; }
+.rack .tile img { width:auto; height:340px; max-width:100%; }
+@media (max-width:560px) { .rack { gap:16px; } .rack .tile img { height:260px; } }
 @media (max-width:560px) { .grid { grid-template-columns:repeat(auto-fill,minmax(140px,1fr)); gap:16px; } header { padding-top:38px; } }
 </style>
 </head>
@@ -57,13 +60,14 @@ a.dl:hover { border-color:#ff7a1a; }
 <header><img src="headline.png" alt="BenDavis.IO"></header>
 <main>
   <h1 class="pagetitle">VCV RACK</h1>
-  <div class="shot"><img src="renders/VCVRACK.png" alt="Datum &mdash; QNT and VGATE in a desktop skiff for VCV Rack"></div>
+  <div class="shot"><img src="renders/VCVRACK.png" alt="QNT and VGATE in a desktop skiff for VCV Rack"></div>
   <ul class="feat">
-    <li>Datum modules for VCV Rack. QNT is the scale source, VGATE is the 8-channel pattern sequencer that shares that scale.</li>
+    <li>Modules for VCV Rack. QNT is the scale source, VGATE is the 8-channel pattern sequencer that shares that scale, and VBLK is the recordable fader bank.</li>
   </ul>
-  <div class="grid">
+  <div class="rack">
     <a class="tile" href="https://payhip.com/b/pXTPi"><span class="imgwrap"><img src="renders/QNT-VCV.png" width="360" height="1140" loading="lazy" alt="QNT &mdash; VCV Rack module by BenDavis.IO"></span><span class="name">QNT &mdash; FREE</span></a>
     <a class="tile" href="https://payhip.com/b/BLRd3"><span class="imgwrap"><img src="renders/VGATE-VCV.png" width="1800" height="1140" loading="lazy" alt="VGATE &mdash; VCV Rack module by BenDavis.IO"></span><span class="name">VGATE &mdash; $20</span></a>
+    <a class="tile" href="https://payhip.com/b/hcAg9"><span class="imgwrap"><img src="renders/VBLK-VCV.png" width="1260" height="1140" loading="lazy" alt="VBLK &mdash; VCV Rack module by BenDavis.IO"></span><span class="name">VBLK &mdash; $20</span></a>
   </div>
   <a class="back" href="index.html">&larr; BENDAVIS.IO</a>
 </main>
