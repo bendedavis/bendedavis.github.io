@@ -2,6 +2,19 @@
 
 Newest first. Every change to the site gets an entry here.
 
+## 1.7.25 - 2026-12-11
+- VCV Rack page moved off datum.html (Ben,
+  2026-12-11: "Not datum.html, all vcv will live on
+  this page"). The VCV Rack catalog now lives at
+  bendavis.io/vcv.html - every VCV module goes
+  there. datum.html is now only a redirect stub to
+  vcv.html so old links land on the VCV page
+  instead of a 404; no VCV content lives at
+  datum.html. Homepage VCV RACK tile and the
+  /links VCV RACK row now point at vcv.html.
+  Page content unchanged (incl. the 1.7.24 QNT
+  gap fix); canonical + og:url repointed.
+
 ## 1.7.24 - 2026-12-11
 - VCV Rack page: QNT white-gap fix (Ben, 2026-12-11
   screenshot: pale bar to the right of the QNT
