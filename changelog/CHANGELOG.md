@@ -2,6 +2,21 @@
 
 Newest first. Every change to the site gets an entry here.
 
+## 1.7.22 - 2026-12-10
+- Label change (Ben, 2026-12-10: website says
+  "datum-vcvrack" - take datum out): the VCV Rack
+  label no longer carries Datum.
+  - Homepage (/index.html): tile now reads VCV RACK
+    (was DATUM - VCV RACK); tile image alt now
+    "VCV Rack". Tile still links to datum.html.
+  - VCV page (/datum.html): page title, og:title,
+    twitter:title and the H1 now read VCV Rack /
+    VCV RACK (Datum removed). Body copy describing
+    the Datum modules themselves is unchanged, and
+    the filename datum.html is unchanged.
+  - Links (/links.html): top row title now VCV RACK
+    (was DATUM FOR VCV RACK); subtitle unchanged.
+
 ## 1.7.21 - 2026-12-08
 - NEW PAGE (/datum.html): DATUM - VCV RACK. The Datum
   modules for VCV Rack now have their own section on
