@@ -2,6 +2,17 @@
 
 Newest first. Every change to the site gets an entry here.
 
+## 1.7.27 - 2026-12-12
+- VCV Rack page (vcv.html): hero 3D render removed
+  (Ben, 2026-12-12: "Take 3d render image off of
+  subpage - that should just live on homepage").
+  The skiff shot (renders/VCVRACK.png in the
+  .shot div under the VCV RACK heading) is gone
+  from vcv.html. Module tiles (own images, names,
+  prices, Payhip links) and the back link
+  unchanged. The homepage is untouched - the same
+  render stays as its VCV RACK tile image.
+
 ## 1.7.26 - 2026-12-12
 - VCV Rack page (vcv.html): description text
   removed (Ben, 2026-12-12: "take away description
