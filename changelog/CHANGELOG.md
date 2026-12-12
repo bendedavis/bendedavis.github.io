@@ -2,6 +2,19 @@
 
 Newest first. Every change to the site gets an entry here.
 
+## 1.7.28 - 2026-12-12
+- VCV Rack page (vcv.html): SUMO tile added as the
+  fourth tile (Ben approved in chat, 2026-12-12).
+  SUMO went live on Payhip the same day
+  (https://payhip.com/b/di0C1, $1); the tile links
+  there and shows the price the same way the other
+  tiles do ("SUMO - $1"). Tile image
+  renders/SUMO-VCV.png (546x1140) is the tight face
+  crop of the SUMO straight-on front render, formed
+  like the other three tile images. QNT, VGATE and
+  VBLK tiles unchanged; no description text
+  restored; homepage untouched.
+
 ## 1.7.27 - 2026-12-12
 - VCV Rack page (vcv.html): hero 3D render removed
   (Ben, 2026-12-12: "Take 3d render image off of
