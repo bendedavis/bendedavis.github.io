@@ -2,6 +2,17 @@
 
 Newest first. Every change to the site gets an entry here.
 
+## 1.7.26 - 2026-12-12
+- VCV Rack page (vcv.html): description text
+  removed (Ben, 2026-12-12: "take away description
+  text on vcv page"). The feat blurb under the
+  skiff shot ("Modules for VCV Rack. QNT is the
+  scale source, VGATE is the 8-channel pattern
+  sequencer that shares that scale, and VBLK is
+  the recordable fader bank.") is gone. Heading,
+  skiff shot, module tiles (names, prices, Payhip
+  links, renders) and the back link unchanged.
+
 ## 1.7.25 - 2026-12-11
 - VCV Rack page moved off datum.html (Ben,
   2026-12-11: "Not datum.html, all vcv will live on
