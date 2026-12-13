@@ -2,6 +2,17 @@
 
 Newest first. Every change to the site gets an entry here.
 
+## 1.7.30 - 2026-12-13
+- VCV Rack page (vcv.html): VGATE demo link reverted
+  (Ben, 2026-12-13, minutes after 1.7.29: "keep the VCV
+  page exactly the same"). The VGATE tile is back to its
+  pre-change form - the whole tile is once again the
+  single link to Payhip - and the demo-link CSS added in
+  1.7.29 is removed. The demo zip itself stays hosted in
+  this repo at downloads/BenDavisIO-VGATE-DEMO-2.2.5.zip;
+  the demo note moves to the Payhip product page instead.
+  QNT, VBLK and SUMO tiles unchanged.
+
 ## 1.7.29 - 2026-12-13
 - VCV Rack page (vcv.html): VGATE demo download added
   (Ben, 2026-12-13, after his own play-test pass on the
