@@ -2,6 +2,19 @@
 
 Newest first. Every change to the site gets an entry here.
 
+## 1.7.29 - 2026-12-13
+- VCV Rack page (vcv.html): VGATE demo download added
+  (Ben, 2026-12-13, after his own play-test pass on the
+  demo's 15-minute expiry and his approval of the look).
+  The demo zip (Windows installer, Mac .pkg, Linux
+  .vcvplugin) is hosted in this Pages repo at
+  downloads/BenDavisIO-VGATE-DEMO-2.2.5.zip, per Ben:
+  "make sure that file goes on my GitHub pages hosting."
+  The VGATE tile keeps its exact size and its image +
+  name buy link to Payhip; one small link in the page's
+  own link style sits under the name: DOWNLOAD DEMO
+  - 15 MIN. QNT, VBLK and SUMO tiles unchanged.
+
 ## 1.7.28 - 2026-12-12
 - VCV Rack page (vcv.html): SUMO tile added as the
   fourth tile (Ben approved in chat, 2026-12-12).
