@@ -2,6 +2,21 @@
 
 Newest first. Every change to the site gets an entry here.
 
+## 1.7.32 - 2026-12-15
+- VCV Rack page (vcv.html): SKEY, ANVIL and DRUMFORGE
+  tiles added as the fifth, sixth and seventh tiles
+  (Ben's in-Rack pass and the Payhip go-live,
+  2026-12-15). All three are $1 on Payhip: SKEY
+  https://payhip.com/b/RbdOg, ANVIL
+  https://payhip.com/b/8EbwS, DRUMFORGE
+  https://payhip.com/b/rz8pC. Tile images
+  renders/SKEY-VCV.png, renders/ANVIL-VCV.png and
+  renders/DRUMFORGE-VCV.png (545x1140) are composites
+  of each shipped plugin's own panel background and
+  widget renders at their default positions, formed
+  like the existing tile images. QNT, VGATE, VBLK
+  and SUMO tiles unchanged.
+
 ## 1.7.31 - 2026-12-15
 - Homepage (index.html): small Instagram and email icons
   added at the bottom of the main page (Ben, 2026-12-15:
