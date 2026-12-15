@@ -2,6 +2,16 @@
 
 Newest first. Every change to the site gets an entry here.
 
+## 1.7.31 - 2026-12-15
+- Homepage (index.html): small Instagram and email icons
+  added at the bottom of the main page (Ben, 2026-12-15:
+  "must have instagram link on my website" / "and an email
+  link" / "at bottom of main page, small icons"). Two 20px
+  inline SVG icons in the site's muted grey, orange on
+  hover: Instagram -> https://www.instagram.com/bendavis.io/
+  and email -> mailto:support@bendavis.io. Tiles and all
+  other pages unchanged.
+
 ## 1.7.30 - 2026-12-13
 - VCV Rack page (vcv.html): VGATE demo link reverted
   (Ben, 2026-12-13, minutes after 1.7.29: "keep the VCV
