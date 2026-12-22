@@ -1,6 +1,6 @@
 bendavis.io - site version
-Version: 1.7.32
-Released: 2026-12-15
+Version: 1.7.33
+Released: 2026-12-22
 
 The current version of the site lives in this file. The full
 history of every change is in /changelog/CHANGELOG.md.

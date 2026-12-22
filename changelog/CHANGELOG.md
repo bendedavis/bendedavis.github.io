@@ -2,6 +2,15 @@
 
 Newest first. Every change to the site gets an entry here.
 
+## 1.7.33 - 2026-12-22
+- Links page (links.html): MINIM COMPLETE row
+  removed (Ben, 2026-12-22). Its destination
+  (store.cherryaudio.com/bundles/minim-complete)
+  returns 404 because the bundle is hidden under
+  the only-Everything-shown rule, so the row was a
+  dead end for anyone arriving from the Instagram
+  bio link. The other 8 rows are unchanged.
+
 ## 1.7.32 - 2026-12-15
 - VCV Rack page (vcv.html): SKEY, ANVIL and DRUMFORGE
   tiles added as the fifth, sixth and seventh tiles
