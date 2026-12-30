@@ -2,6 +2,19 @@
 
 Newest first. Every change to the site gets an entry here.
 
+## 1.7.34 - 2026-12-30
+- VCV Rack page (vcv.html): "ALL VCV RACK MODULES
+  ON PAYHIP" store link added above the back-to-home
+  link (https://payhip.com/BendavisIO), and
+  object-fit:contain added to the .rack tile image
+  rule so a wide tile clamped by max-width:100% on a
+  narrow screen keeps its aspect instead of being
+  squeezed.
+- Voltage Modular page (voltage.html): footer
+  cross-link "BenDavis.IO on Payhip (VCV Rack)"
+  (https://payhip.com/BendavisIO) added next to the
+  Cherry Audio store link.
+
 ## 1.7.33 - 2026-12-22
 - Links page (links.html): MINIM COMPLETE row
   removed (Ben, 2026-12-22). Its destination
