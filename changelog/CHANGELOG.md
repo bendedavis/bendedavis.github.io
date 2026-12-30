@@ -2,6 +2,25 @@
 
 Newest first. Every change to the site gets an entry here.
 
+## 1.7.35 - 2026-12-30
+- Voltage Modular page (voltage.html): 35 module
+  tiles added with their store panel images, so
+  the page now shows 114 of the 138 live modules.
+  Series One gains BRICK, CORE, DGRD, ENVCA,
+  FRAME, HIHAT, HRMN, LOOP, MODV, PDST, RESEQ,
+  STAL, TABL, TRSH, VOTE and WIDO; Series MINIM
+  gains FLTX, REES and RIMS; Series Micro gains
+  ASR, BRST, CDIV, CLMP, DICE, FLCTR, MEDN,
+  OCTD, PANN, WIDN and XOVR; Series Util gains
+  CMPT, SMRF, SPAN and XFAD; and a Series GTR
+  section opens with CABN. Every tile links to
+  its Cherry Audio store page, and the JSON-LD
+  catalog and page description were updated to
+  match. The remaining 24 live modules (the
+  legacy line, plus GLIDV) have no usable panel
+  image on their store pages or in the module
+  packages, so no tiles were made for them yet.
+
 ## 1.7.34 - 2026-12-30
 - VCV Rack page (vcv.html): "ALL VCV RACK MODULES
   ON PAYHIP" store link added above the back-to-home
