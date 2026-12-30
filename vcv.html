@@ -53,7 +53,7 @@ a.dl:hover { border-color:#ff7a1a; }
 .rack { display:flex; flex-wrap:wrap; gap:26px; justify-content:center; align-items:flex-start; }
 .rack .tile { display:flex; flex-direction:column; align-items:center; }
 .rack .tile .imgwrap { background:transparent; }
-.rack .tile img { width:auto; height:340px; max-width:100%; }
+.rack .tile img { width:auto; height:340px; max-width:100%; object-fit:contain; }
 @media (max-width:560px) { .rack { gap:16px; } .rack .tile img { height:260px; } }
 @media (max-width:560px) { .grid { grid-template-columns:repeat(auto-fill,minmax(140px,1fr)); gap:16px; } header { padding-top:38px; } }
 </style>
@@ -71,6 +71,7 @@ a.dl:hover { border-color:#ff7a1a; }
     <a class="tile" href="https://payhip.com/b/8EbwS"><span class="imgwrap"><img src="renders/ANVIL-VCV.png" width="545" height="1140" loading="lazy" alt="ANVIL &mdash; VCV Rack module by BenDavis.IO"></span><span class="name">ANVIL &mdash; $1</span></a>
     <a class="tile" href="https://payhip.com/b/rz8pC"><span class="imgwrap"><img src="renders/DRUMFORGE-VCV.png" width="545" height="1140" loading="lazy" alt="DRUMFORGE &mdash; VCV Rack module by BenDavis.IO"></span><span class="name">DRUMFORGE &mdash; $1</span></a>
   </div>
+  <a class="back" href="https://payhip.com/BendavisIO">ALL VCV RACK MODULES ON PAYHIP &rarr;</a>
   <a class="back" href="index.html">&larr; BENDAVIS.IO</a>
 </main>
 </body>
