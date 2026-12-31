@@ -2,6 +2,19 @@
 
 Newest first. Every change to the site gets an entry here.
 
+## 1.7.36 - 2026-12-31
+- VCV Rack page (vcv.html): WISP tile added as the
+  eighth tile (Ben, 2026-12-31: "Make sure wisp is
+  in vcv section of my site"). WISP 2.1.1 is live
+  FREE on Payhip (https://payhip.com/b/h4esv, $0 /
+  Free Download, no promo code); the tile links
+  there and shows "WISP - FREE" like QNT's tile.
+  Tile image renders/WISP-VCV.png (540x1140) is
+  the shipped WISP 2.1.1 VCV faceplate composite
+  (WISP-2.1.1-face.png, sha256 7cfee337...),
+  formed like the existing tile images. The other
+  seven tiles are unchanged.
+
 ## 1.7.35 - 2026-12-30
 - Voltage Modular page (voltage.html): 35 module
   tiles added with their store panel images, so
