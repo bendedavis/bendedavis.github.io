@@ -2,6 +2,24 @@
 
 Newest first. Every change to the site gets an entry here.
 
+## 1.7.37 - 2026-12-31
+- VCV Rack page (vcv.html): meta descriptions fixed
+  (Ben, 2026-12-31: "So you need to fix meta data").
+  The name="description", og:description and
+  twitter:description tags still described only
+  QNT, VGATE and VBLK - the stale text Reddit's
+  link preview pulled for today's r/vcvrack WISP
+  post. All three now read: "Modules for VCV Rack
+  by BenDavis.IO on Payhip: QNT (free), VGATE
+  ($20), VBLK ($20), SUMO ($1), SKEY ($1), ANVIL
+  ($1), DRUMFORGE ($1), and WISP, a free lo-fi
+  PT2399-style delay." Metadata only - no visible
+  on-page description was restored (removed on
+  purpose 2026-12-12), and tiles, prices, links
+  and page body are unchanged. A full-tree grep
+  confirmed vcv.html was the only file carrying
+  the old string.
+
 ## 1.7.36 - 2026-12-31
 - VCV Rack page (vcv.html): WISP tile added as the
   eighth tile (Ben, 2026-12-31: "Make sure wisp is
